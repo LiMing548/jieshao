@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人博客与作品集</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">我的作品集</div>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#works">作品</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="avatar-container">
+                <img src="images/avatar.jpg" alt="头像" class="avatar" onerror="this.src='https://via.placeholder.com/150'">
+            </div>
+            <h1>您好，我是<span class="highlight">您的名字</span></h1>
+            <p class="subtitle">前端开发者 / 设计师 / 创作者</p>
+            <p class="bio">这里是一段个人简介，您可以介绍自己的专业背景、技能和兴趣爱好。</p>
+            <div class="social-links">
+                <a href="#" class="social-btn">GitHub</a>
+                <a href="#" class="social-btn">邮箱</a>
+                <a href="#" class="social-btn">微博</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="works" class="works">
+        <h2 class="section-title">我的作品</h2>
+        <div class="works-grid">
+            <div class="work-item" data-title="作品一" data-desc="这是作品一的详细描述，介绍了项目的背景、技术栈和实现过程。">
+                <img src="images/work1.jpg" alt="作品一" onerror="this.src='https://via.placeholder.com/400x300'">
+                <div class="work-overlay">
+                    <h3>作品一</h3>
+                    <p>点击查看详情</p>
+                </div>
+            </div>
+            <div class="work-item" data-title="作品二" data-desc="这是作品二的详细描述，介绍了项目的背景、技术栈和实现过程。">
+                <img src="images/work2.jpg" alt="作品二" onerror="this.src='https://via.placeholder.com/400x300'">
+                <div class="work-overlay">
+                    <h3>作品二</h3>
+                    <p>点击查看详情</p>
+                </div>
+            </div>
+            <div class="work-item" data-title="作品三" data-desc="这是作品三的详细描述，介绍了项目的背景、技术栈和实现过程。">
+                <img src="images/work3.jpg" alt="作品三" onerror="this.src='https://via.placeholder.com/400x300'">
+                <div class="work-overlay">
+                    <h3>作品三</h3>
+                    <p>点击查看详情</p>
+                </div>
+            </div>
+            <div class="work-item" data-title="作品四" data-desc="这是作品四的详细描述，介绍了项目的背景、技术栈和实现过程。">
+                <img src="images/work4.jpg" alt="作品四" onerror="this.src='https://via.placeholder.com/400x300'">
+                <div class="work-overlay">
+                    <h3>作品四</h3>
+                    <p>点击查看详情</p>
+                </div>
+            </div>
+            <div class="work-item" data-title="作品五" data-desc="这是作品五的详细描述，介绍了项目的背景、技术栈和实现过程。">
+                <img src="images/work5.jpg" alt="作品五" onerror="this.src='https://via.placeholder.com/400x300'">
+                <div class="work-overlay">
+                    <h3>作品五</h3>
+                    <p>点击查看详情</p>
+                </div>
+            </div>
+            <div class="work-item" data-title="作品六" data-desc="这是作品六的详细描述，介绍了项目的背景、技术栈和实现过程。">
+                <img src="images/work6.jpg" alt="作品六" onerror="this.src='https://via.placeholder.com/400x300'">
+                <div class="work-overlay">
+                    <h3>作品六</h3>
+                    <p>点击查看详情</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">联系我</h2>
+        <div class="contact-container">
+            <div class="wechat-section">
+                <h3>微信扫码联系</h3>
+                <div class="qrcode">
+                    <img src="images/wechat-qr.png" alt="微信二维码" onerror="this.src='https://via.placeholder.com/200'">
+                </div>
+            </div>
+            <div class="message-board">
+                <h3>留言板</h3>
+                <form id="messageForm">
+                    <input type="text" name="name" placeholder="您的名字" required>
+                    <input type="email" name="email" placeholder="您的邮箱" required>
+                    <textarea name="message" placeholder="请输入留言内容..." required></textarea>
+                    <button type="submit">发送留言</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="workModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img src="" alt="作品详情" id="modalImg">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDesc"></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 我的个人博客与作品集. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
